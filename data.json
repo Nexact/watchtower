@@ -3,6 +3,14 @@
         "feedname": "lobster",
         "items": [
             {
+                "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+                "href": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
+            },
+            {
+                "title": "Embedded Rust from Scratch",
+                "href": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html"
+            },
+            {
                 "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
                 "href": "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
             },
@@ -11,20 +19,44 @@
                 "href": "https://00f.net/2026/12/04/minisign2/"
             },
             {
-                "title": "addEventListener discards duplicates",
-                "href": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/"
-            },
-            {
-                "title": "Embedded Rust from Scratch",
-                "href": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html"
-            },
-            {
-                "title": "Software purpose built for Nix",
-                "href": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix"
+                "title": "How we sped up Forester by 10x",
+                "href": "https://www.forester-notes.org/K9UX/"
             },
             {
                 "title": "Aseprite Model Maker 3D",
                 "href": "https://puszke.itch.io/asepritemodelmaker"
+            },
+            {
+                "title": "For random numbers on the GPU, encrypt a counter",
+                "href": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/"
+            },
+            {
+                "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+                "href": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+            },
+            {
+                "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+                "href": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302"
+            },
+            {
+                "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
+                "href": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html"
+            },
+            {
+                "title": "What are the filter / map / reduce of error handling?",
+                "href": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/"
+            },
+            {
+                "title": "addEventListener discards duplicates",
+                "href": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/"
+            },
+            {
+                "title": "NixOS deployment tool Colmena 0.6.0 released",
+                "href": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681"
+            },
+            {
+                "title": "Software purpose built for Nix",
+                "href": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix"
             },
             {
                 "title": "Snapshot tests in Gleam: smarter testing, less work",
@@ -35,24 +67,16 @@
                 "href": "https://modulovalue.com/blog/vectorizing-ascii-decoding/"
             },
             {
-                "title": "How we sped up Forester by 10x",
-                "href": "https://www.forester-notes.org/K9UX/"
+                "title": "Steam, WebKit and the Road to Mac OS 9",
+                "href": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9"
             },
             {
-                "title": "NixOS deployment tool Colmena 0.6.0 released",
-                "href": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681"
-            },
-            {
-                "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
-                "href": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html"
+                "title": "Programming Domain Warping: Water, Fire and everything in between",
+                "href": "https://www.youtube.com/watch?v=AVTuFuE55Pg"
             },
             {
                 "title": "Metronomes in JavaScript (2019)",
                 "href": "https://meowni.ca/posts/metronomes/"
-            },
-            {
-                "title": "Steam, WebKit and the Road to Mac OS 9",
-                "href": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9"
             },
             {
                 "title": "Capitulation Address: Realise Software for Social Need",
@@ -77,30 +101,6 @@
             {
                 "title": "The future of Lume",
                 "href": "https://lume.land/blog/posts/lume-4/"
-            },
-            {
-                "title": "luaj, an implementation of Lua for JVM/J2ME",
-                "href": "http://luaj.org/luaj/3.0/README.html"
-            },
-            {
-                "title": "Towards Proof of Authorship",
-                "href": "https://evancz.dev/towards-proof-of-authorship"
-            },
-            {
-                "title": "Wax: A User-Friendly Syntax for WebAssembly",
-                "href": "https://tarides.com/blog/2026-11-26-wax/"
-            },
-            {
-                "title": "Rex is now available to everyone",
-                "href": "https://www.superlogical.com/updates/rex-available-to-everyone"
-            },
-            {
-                "title": "What are you doing this weekend?",
-                "href": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend"
-            },
-            {
-                "title": "How I almost found the eMudhra d=4 Private Key",
-                "href": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
             }
         ]
     },
@@ -153,6 +153,22 @@
         "feedname": "slashdot",
         "items": [
             {
+                "title": "Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military",
+                "href": "https://hardware.slashdot.org/story/26/12/05/2118251/nvidia-core-partner-is-part-owned-by-china-has-links-to-its-military?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+            },
+            {
+                "title": "Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert",
+                "href": "https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+            },
+            {
+                "title": "Bitcoin Drops 26% For the Week. Was Warren Buffet Right?",
+                "href": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+            },
+            {
+                "title": "The Last Human Release of SQLite",
+                "href": "https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+            },
+            {
                 "title": "Five Die At Russian Nuclear Weapons Research Facility in a Gunpowder Explosion",
                 "href": "https://hardware.slashdot.org/story/26/12/06/0620204/five-die-at-russian-nuclear-weapons-research-facility-in-a-gunpowder-explosion?utm_source=rss1.0mainlinkanon&utm_medium=feed"
             },
@@ -195,22 +211,6 @@
             {
                 "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
                 "href": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-            },
-            {
-                "title": "Bitcoin Fell 65% and Nobody Hacked It",
-                "href": "https://it.slashdot.org/story/26/12/05/0514221/bitcoin-fell-65-and-nobody-hacked-it?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-            },
-            {
-                "title": "GameStop's Game Informer Vault Auction Hits eBay's $100 Million Limit",
-                "href": "https://games.slashdot.org/story/26/12/05/0525246/gamestops-game-informer-vault-auction-hits-ebays-100-million-limit?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-            },
-            {
-                "title": "California To Chatbot-Weary Customers: Starting In 2027, You Can Demand a Human Agent",
-                "href": "https://yro.slashdot.org/story/26/12/04/2340251/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-            },
-            {
-                "title": "Nvidia Delays Quarterly Earnings Filing, Investigates Ex-Sales Chief For Relationship With Customer",
-                "href": "https://news.slashdot.org/story/26/12/04/2328221/nvidia-delays-quarterly-earnings-filing-investigates-ex-sales-chief-for-relationship-with-customer?utm_source=rss1.0mainlinkanon&utm_medium=feed"
             }
         ]
     },
@@ -617,48 +617,116 @@
         "feedname": "hackernews",
         "items": [
             {
+                "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+                "href": "https://hy.tencent.ai/research/hymath?langVersion=en"
+            },
+            {
+                "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+                "href": "https://www.dogatekin.com/blog/zurich-cryptogram/"
+            },
+            {
+                "title": "How fast can you break an elliptic curve?",
+                "href": "https://ecdlp.live/"
+            },
+            {
+                "title": "I Randomly Started Caring About Coconut Water",
+                "href": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
+            },
+            {
+                "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+                "href": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
+            },
+            {
+                "title": "LLM UI Smells and How to Avoid Them",
+                "href": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+            },
+            {
+                "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+                "href": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"
+            },
+            {
+                "title": "Mid-conversation system instructions in the Gemini API",
+                "href": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+            },
+            {
+                "title": "How Hot Are Mitochondria?",
+                "href": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
+            },
+            {
+                "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+                "href": "https://artie.com/careers"
+            },
+            {
+                "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+                "href": "https://cactuscompute.com/blog/mirage"
+            },
+            {
                 "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
                 "href": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
             },
             {
-                "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-                "href": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
-            },
-            {
-                "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-                "href": "https://microsoft.ai/news/mai-transcribe-2-5/"
-            },
-            {
-                "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-                "href": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
-            },
-            {
-                "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-                "href": "https://www.anthropic.com/news/joint-statement-cryptography"
-            },
-            {
-                "title": "Minisign 2 Is Here",
-                "href": "https://00f.net/2026/12/04/minisign2/"
-            },
-            {
-                "title": "The bitter lesson for agent memory",
-                "href": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-            },
-            {
-                "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-                "href": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+                "title": "US home prices: record highs in dollars, but not after inflation",
+                "href": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/"
             },
             {
                 "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
                 "href": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
             },
             {
-                "title": "Open Music Theory",
-                "href": "https://viva.pressbooks.pub/openmusictheory/"
+                "title": "Making It Easier to Build and Ship Games on Xbox",
+                "href": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
             },
             {
-                "title": "I gave Claude a $100 drone and some instructions",
-                "href": "https://oleksgorpynich.com/blog/claude-drone"
+                "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+                "href": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
+            },
+            {
+                "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+                "href": "https://twitter.com/ns123abc/status/2128911006709457268"
+            },
+            {
+                "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+                "href": "https://microsoft.ai/news/mai-transcribe-2-5/"
+            },
+            {
+                "title": "Local models are good enough now",
+                "href": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+            },
+            {
+                "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+                "href": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+            },
+            {
+                "title": "Minisign 2 Is Here",
+                "href": "https://00f.net/2026/12/04/minisign2/"
+            },
+            {
+                "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+                "href": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+            },
+            {
+                "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+                "href": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+            },
+            {
+                "title": "Killed Any Mutants Lately?",
+                "href": "https://entropicthoughts.com/killed-any-mutants-recently"
+            },
+            {
+                "title": "An Antikythera Field Trip",
+                "href": "https://analogue.press/p/an-antikythera-field-trip"
+            },
+            {
+                "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+                "href": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/"
+            },
+            {
+                "title": "The bitter lesson for agent memory",
+                "href": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+            },
+            {
+                "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+                "href": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens"
             },
             {
                 "title": "OpenBridge, a modern standard for industrial UIs",
@@ -667,74 +735,6 @@
             {
                 "title": "The need for at least a third mobile OS option",
                 "href": "https://blog.ovalerio.net/archives/3359"
-            },
-            {
-                "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-                "href": "https://www.youtube.com/watch?v=-1AajkwngqM"
-            },
-            {
-                "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-                "href": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
-            },
-            {
-                "title": "Two-Photon Mesoscope",
-                "href": "https://github.com/benkrasnow/Two_photon_mesoscope"
-            },
-            {
-                "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-                "href": "https://github.com/ActionRetro/nugget-linux"
-            },
-            {
-                "title": "Mistral Vibe: The coding agent for chonky codebases",
-                "href": "https://mistral.ai/products/vibe/"
-            },
-            {
-                "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-                "href": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-            },
-            {
-                "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-                "href": "https://github.com/baidu/Unlimited-SVG/"
-            },
-            {
-                "title": "Handling dates and times in SQL queries with PostgreSQL",
-                "href": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql"
-            },
-            {
-                "title": "Yes, P-256 is probably cooked",
-                "href": "https://www.int08h.com/post/how-cooked-are-your-keys/"
-            },
-            {
-                "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-                "href": "https://dreamstation.systems/personal/dkimdebian.html"
-            },
-            {
-                "title": "Cryptography rumors are getting more specific",
-                "href": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
-            },
-            {
-                "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-                "href": "https://ghollbeck.github.io/claude-coke-blog/"
-            },
-            {
-                "title": "Owls in Towels",
-                "href": "https://owlsintowels.org/"
-            },
-            {
-                "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
-                "href": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
-            },
-            {
-                "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-                "href": "https://new.life.com/stories-details/michael-levin-consciousness"
-            },
-            {
-                "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-                "href": "https://polyproto.org/blog/2026/12/04/pqc-situation/"
-            },
-            {
-                "title": "They should be dead: how snow insects survive freezing temps",
-                "href": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
             }
         ]
     }
